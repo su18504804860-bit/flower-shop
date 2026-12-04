@@ -4,6 +4,8 @@
 
 《Web 前端技术开发》课程大作业。原生 HTML5 + CSS3 + JavaScript，无任何框架、无构建步骤、无后端，双击即开。
 
+**在线访问：<https://su18504804860-bit.github.io/flower-shop/>**
+
 ---
 
 ## 一、5 分钟跑起来
@@ -187,24 +189,27 @@ heat = 浏览量 × 0.2 + 销量 × 1.5 + 收藏量 × 1.2
 
 ---
 
-## 五、部署
+## 五、在线地址与部署
 
-### GitHub Pages
+**在线访问：<https://su18504804860-bit.github.io/flower-shop/>**
+
+托管在 GitHub Pages（`main` 分支根目录，无需构建）。仓库：<https://github.com/su18504804860-bit/flower-shop>
+
+> 路径全部用相对路径（`pages/` 下自动加 `../`），子目录部署无需改代码。PWA 与 Service Worker 在 HTTPS 下正常工作——线上访问时断网刷新仍可浏览已缓存页面。
+
+### 自己重新部署
 
 ```bash
-git init && git add . && git commit -m "feat: 花野 FLORA 网上花店"
-git branch -M main
-git remote add origin https://github.com/<your-name>/flower-shop.git
-git push -u origin main
+git clone https://github.com/su18504804860-bit/flower-shop.git
+cd flower-shop
+python tools/devserver.py 8099     # 本地预览 http://127.0.0.1:8099
 ```
 
-仓库 Settings → Pages → Source 选 `main` / `/ (root)`，等 1 分钟即可访问 `https://<your-name>.github.io/flower-shop/`。
+推到自己的仓库后，Settings → Pages → Source 选 `Deploy from a branch` → `main` / `/ (root)`，约 1 分钟生效，地址为 `https://<用户名>.github.io/flower-shop/`。
 
-> 路径全部用相对路径（`pages/` 下自动加 `../`），子目录部署无需改代码。PWA 在 HTTPS 下自动生效。
+### Netlify（备选）
 
-### Netlify
-
-把整个 `flower-shop` 目录拖进 Netlify Drop，或连接仓库、构建命令留空、发布目录填 `/`。无需 `netlify.toml`。
+把整个 `flower-shop` 目录拖进 Netlify Drop，构建命令留空、发布目录填 `/`，无需配置文件。
 
 ---
 
