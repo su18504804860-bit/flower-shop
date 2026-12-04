@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>下单成功 · 花野 FLORA</title>
+  <meta name="description" content="订单提交成功，查看订单号、配送时间与收货信息。">
+  <meta name="theme-color" content="#FBF7F3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="../assets/css/static.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main" class="success-page">
+  <div class="container">
+    <div class="success-card">
+      <div class="success-card__icon" data-icon="check"></div>
+      <h1>订单已提交，花就交给花艺师了</h1>
+      <p>我们会在备花前给你发一条确认消息。如果贺卡想改字，下单后 1 小时内联系客服都可以改。</p>
+
+      <div class="timeline" aria-label="订单进度">
+        <div class="timeline__step is-done"><span class="timeline__dot" data-icon="check"></span>已下单</div>
+        <div class="timeline__step is-done"><span class="timeline__dot" data-icon="check"></span>已支付</div>
+        <div class="timeline__step"><span class="timeline__dot"></span>花艺师备花</div>
+        <div class="timeline__step"><span class="timeline__dot"></span>配送到手</div>
+      </div>
+
+      <div class="order-info" id="order-info">
+        <div class="order-info__row"><span>订单号</span><b id="s-order-no">—</b></div>
+        <div class="order-info__row"><span>下单时间</span><b id="s-time">—</b></div>
+        <div class="order-info__row"><span>实付金额</span><b id="s-total">—</b></div>
+        <div class="order-info__row"><span>收货人</span><b id="s-receiver">—</b></div>
+        <div class="order-info__row"><span>配送地址</span><b id="s-address">—</b></div>
+        <div class="order-info__row"><span>送达时间</span><b id="s-slot">—</b></div>
+        <div class="order-info__row"><span>支付方式</span><b id="s-pay">—</b></div>
+      </div>
+
+      <div class="success-actions">
+        <button class="btn btn--primary" type="button" id="copy-order">复制订单号</button>
+        <a class="btn btn--ghost" href="user.html?tab=orders">查看我的订单</a>
+        <a class="btn btn--ghost" href="list.html">继续挑花</a>
+      </div>
+      <p style="font-size:.6875rem;color:var(--ink-3)">本页为纯静态教学演示，不涉及真实支付与真实花材配送。</p>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../data/seed.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/ui.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/success.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 依赖与临时产物
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# 打包输出
+web-frontend-project_*.zip
+
+# 作业交付物（报告 / PPT / 日志含学号，仅本地提交，不上传公开仓库）
+deliverables/

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>花野 FLORA · 把今天的心情，包成一束花</title>
+  <meta name="description" content="花野 FLORA 网上花店：当日鲜切、花艺师手绑、呼和浩特同城 3 小时送达。玫瑰、郁金香、向日葵、永生花、花盒与开业花篮，按场合一键挑花。">
+  <meta name="theme-color" content="#FBF7F3">
+  <meta property="og:title" content="花野 FLORA · 把今天的心情，包成一束花">
+  <meta property="og:description" content="不是只有节日才值得买花。当日鲜切、手绑花束、同城 3 小时达。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/banner/hero-1.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/img/banner/hero-1.jpg">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+  <link rel="stylesheet" href="assets/css/static.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script>
+    /* 首屏前应用主题，避免深色模式闪白 */
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) { /* ignore */ }
+  </script>
+</head>
+<body>
+<div id="site-header"></div>
+<noscript><div class="container" style="padding:16px"><strong>花野 FLORA</strong> · <a href="pages/list.html">全部花束</a> · <a href="pages/occasion.html">按场合挑</a> · <a href="pages/cart.html">购物车</a>（当前浏览器禁用了 JavaScript，页面功能不可用）</div></noscript>
+
+<main id="main">
+
+  <!-- ============ 首屏 ============ -->
+  <section class="hero" aria-label="首屏推荐">
+    <div class="hero__slides" id="hero-slides" aria-hidden="true">
+      <div class="hero__slide is-active"><img src="assets/img/banner/hero-1.jpg" alt="暖光室内，一双手抱着粉白相间的混搭花束" width="1400" height="787" fetchpriority="high"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="hero__eyebrow" id="hero-eyebrow">SAME-DAY DELIVERY · 呼和浩特</p>
+        <h1 id="hero-title">给平凡的一天，<br>加一点<span class="hero__serif">浪漫</span></h1>
+        <p class="hero__text" id="hero-text">不是只有节日才值得买花。加班后的自己、搬家的朋友、妈妈普通的周三，都值得一束刚剪下来的新鲜。</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" id="hero-cta" href="pages/list.html">挑一束今日花单<span aria-hidden="true">→</span></a>
+          <a class="btn btn--outline-light btn--lg" href="pages/occasion.html">按场合挑花</a>
+        </div>
+        <div class="hero__dots" id="hero-dots" role="tablist" aria-label="首屏轮播"></div>
+      </div>
+      <aside class="hero__aside" aria-label="服务数据">
+        <div><b>3h</b><p>同城送达</p></div>
+        <div><b>4.9</b><p>2,400+ 条真实评价</p></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 服务承诺 ============ -->
+  <section class="container" aria-label="服务承诺">
+    <div class="usp">
+      <div class="usp__item"><span class="usp__icon" data-icon="leaf"></span><div><b>当日鲜切</b><span>凌晨到店 · 当天售完即止</span></div></div>
+      <div class="usp__item"><span class="usp__icon" data-icon="truck"></span><div><b>同城 3 小时达</b><span>呼和浩特市区 · 18:00 前下单</span></div></div>
+      <div class="usp__item"><span class="usp__icon" data-icon="sparkle"></span><div><b>花艺师手绑</b><span>每束附署名卡片</span></div></div>
+      <div class="usp__item"><span class="usp__icon" data-icon="shield"></span><div><b>不满意重做</b><span>收货 48 小时内 · 拍照即处理</span></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 分类 ============ -->
+  <section class="section section--soft" aria-labelledby="cat-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__main">
+          <p class="eyebrow">Shop by flower</p>
+          <h2 id="cat-title">你喜欢的，才是对的</h2>
+          <p>按花材进店。不必懂品种，看见颜色顺眼就够了。</p>
+        </div>
+        <a class="section-link" href="pages/list.html">全部花束<span data-icon="arrow-right"></span></a>
+      </div>
+      <div class="cat-strip reveal" id="cat-strip" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ 热榜 ============ -->
+  <section class="section" aria-labelledby="rank-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__main">
+          <p class="eyebrow">Weekly best</p>
+          <h2 id="rank-title">本周热榜</h2>
+          <p>销量 + 收藏 + 浏览加权排序，卖得最好的通常不会踩雷。</p>
+        </div>
+        <a class="section-link" href="pages/list.html?sort=heat">看完整榜单<span data-icon="arrow-right"></span></a>
+      </div>
+      <div class="p-grid reveal" id="rank-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ 品牌故事 ============ -->
+  <section class="section section--soft" aria-labelledby="story-title">
+    <div class="container">
+      <div class="editorial">
+        <div class="editorial__media reveal">
+          <img src="assets/img/banner/hero-2.jpg" alt="奶油色桌面上摆着花盒、咖啡与手写信" width="1400" height="787" loading="lazy">
+          <button class="editorial__badge" type="button" id="play-atelier" aria-label="播放花艺师手绑花束的视频">
+            <span data-icon="play"></span>看 45 秒：一束花怎么被绑出来
+          </button>
+        </div>
+        <div class="editorial__copy reveal">
+          <p class="eyebrow">Our way</p>
+          <h2 id="story-title">我们不卖「节日仪式感」，<br>卖的是普通日子的那一点好</h2>
+          <p>花野开在呼和浩特赛罕区一间不大的工作室里。每天早上六点去花市，只拿当天能卖完的量——所以我们宁可售罄，也不把昨天的花混进今天的货。</p>
+          <p>包装不做浮夸堆料：一层雾面纸，一根缎带，一张写了花名的卡片。我们相信，花本身足够好看，不用再拿别的东西盖住它。</p>
+          <ul class="editorial__list">
+            <li><span data-icon="check"></span>花材当日到店，隔夜花不上架</li>
+            <li><span data-icon="check"></span>每束由花艺师手绑，附养护卡片与署名</li>
+            <li><span data-icon="check"></span>呼和浩特市区 3 小时送达，可指定时间段</li>
+          </ul>
+          <a class="btn btn--ghost" href="pages/about.html">关于花野<span data-icon="arrow-right"></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 新品 ============ -->
+  <section class="section" aria-labelledby="new-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__main">
+          <p class="eyebrow">Just arrived</p>
+          <h2 id="new-title">刚上架</h2>
+          <p>花艺师最近在试的新配色、新器型。</p>
+        </div>
+        <a class="section-link" href="pages/list.html?sort=new">看全部新品<span data-icon="arrow-right"></span></a>
+      </div>
+      <div class="p-grid reveal" id="new-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ 场合 ============ -->
+  <section class="section section--soft" aria-labelledby="scene-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__main">
+          <p class="eyebrow">Shop by moment</p>
+          <h2 id="scene-title">不知道该送什么，就从这里进</h2>
+          <p>按关系、按场合挑。选错花色比不送更尴尬，我们替你想过一遍。</p>
+        </div>
+        <a class="section-link" href="pages/occasion.html">全部场景<span data-icon="arrow-right"></span></a>
+      </div>
+      <div class="scene-grid reveal" id="scene-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ 评价 ============ -->
+  <section class="section" aria-labelledby="review-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-head__main">
+          <p class="eyebrow">Real reviews</p>
+          <h2 id="review-title">他们买过之后</h2>
+          <p>来自真实订单评价，没有修图，也没有请人写。</p>
+        </div>
+        <span class="section-link" aria-hidden="true">平均 4.9 / 5 · 2,400+ 条</span>
+      </div>
+      <div class="review-grid reveal" id="review-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 订阅 ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="newsletter reveal">
+        <div>
+          <p class="eyebrow" style="color:rgba(255,255,255,.7)">Weekly letter</p>
+          <h2>每周一封花信</h2>
+          <p>新花到店、养护提醒、限定花束先知道。不发广告，一周一封，随时退订。</p>
+        </div>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <label class="sr-only" for="newsletter-email">邮箱地址</label>
+          <input class="input" id="newsletter-email" type="email" name="email" placeholder="你的邮箱" autocomplete="email" required>
+          <button class="btn btn--primary" type="submit">订阅</button>
+          <p class="newsletter__ok" id="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="data/seed.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

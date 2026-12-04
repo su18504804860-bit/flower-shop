@@ -1,0 +1,5 @@
+项目：网上鲜花商城
+主色：#e66b85
+背景色：#f8f0f2
+断点：手机≤480；平板 481‑768；PC≥768
+商品字段：id、name、price、img、categoryId、occasion、sales、views、collect、desc、specs

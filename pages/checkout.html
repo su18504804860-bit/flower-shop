@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>填写订单 · 花野 FLORA</title>
+  <meta name="description" content="花野 FLORA 结算页：填写收货信息、选择配送时间段与支付方式，提交前自动完成表单校验。">
+  <meta name="theme-color" content="#FBF7F3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="../assets/css/static.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span aria-hidden="true">/</span>
+      <a href="cart.html">购物车</a><span aria-hidden="true">/</span><em>填写订单</em>
+    </nav>
+
+    <div class="page-head">
+      <h1>填写订单</h1>
+      <p>填完就能送出去。配送地址仅保存在本机浏览器，不会上传到任何服务器。</p>
+    </div>
+
+    <form class="checkout-layout" id="checkout-form" novalidate>
+      <div>
+        <!-- 收货信息 -->
+        <section class="checkout-card">
+          <div class="checkout-card__head"><span class="step">1</span><h2>收货信息</h2><span id="addr-hint"></span></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="receiver">收货人 <span class="req">*</span></label>
+              <input class="input" id="receiver" name="receiver" type="text" placeholder="怎么称呼" autocomplete="name" required maxlength="20">
+            </div>
+            <div class="field">
+              <label for="phone">手机号 <span class="req">*</span></label>
+              <input class="input" id="phone" name="phone" type="tel" placeholder="11 位手机号" autocomplete="tel" inputmode="numeric" required maxlength="11">
+            </div>
+            <div class="field">
+              <label for="city">城市 <span class="req">*</span></label>
+              <select class="select" id="city" name="city" required>
+                <option value="呼和浩特">呼和浩特（同城 3 小时达）</option>
+                <option value="包头">包头（次日达）</option>
+                <option value="鄂尔多斯">鄂尔多斯（次日达）</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="district">区域 <span class="req">*</span></label>
+              <select class="select" id="district" name="district" required>
+                <option value="赛罕区">赛罕区</option>
+                <option value="新城区">新城区</option>
+                <option value="回民区">回民区</option>
+                <option value="玉泉区">玉泉区</option>
+              </select>
+            </div>
+            <div class="field" style="grid-column:1/-1">
+              <label for="address">详细地址 <span class="req">*</span></label>
+              <input class="input" id="address" name="address" type="text" placeholder="街道、门牌号、楼层房间号" autocomplete="street-address" required maxlength="60">
+              <span class="field__hint">送到公司/学校请写清楼栋与工位，花束会交到前台或本人手上。</span>
+            </div>
+          </div>
+          <label class="check" style="margin-top:-2px"><input type="checkbox" id="save-addr" name="saveAddress" checked><span>保存为我的收货地址，下次直接选</span></label>
+        </section>
+
+        <!-- 配送时间 -->
+        <section class="checkout-card">
+          <div class="checkout-card__head"><span class="step">2</span><h2>配送时间</h2><span>呼和浩特市区 09:00–21:00</span></div>
+          <div class="chip-group" id="date-chips" style="margin-bottom:12px"></div>
+          <label class="sr-only" for="date-input">指定日期</label>
+          <input class="input" id="date-input" name="deliveryDate" type="date" style="margin-bottom:14px">
+          <span class="spec-group__title" style="display:block;margin-bottom:8px">送达时间段</span>
+          <div class="time-slots" id="time-slots"></div>
+          <p class="field__hint" style="margin-top:10px">当日 18:00 后下单，最早可选次日 09:00–12:00。</p>
+        </section>
+
+        <!-- 贺卡与备注 -->
+        <section class="checkout-card">
+          <div class="checkout-card__head"><span class="step">3</span><h2>贺卡与备注</h2><span>免费手写</span></div>
+          <div class="field">
+            <label for="card-text">贺卡留言</label>
+            <textarea class="textarea" id="card-text" name="cardText" maxlength="100" placeholder="想替你说的话写在这里，花艺师会用钢笔手写（最多 100 字）"></textarea>
+            <div class="word-count"><span id="card-count">0</span>/100</div>
+          </div>
+          <div class="field">
+            <label for="order-memo">订单备注</label>
+            <input class="input" id="order-memo" name="memo" type="text" maxlength="50" placeholder="例如：不要打电话，到了放门口">
+          </div>
+        </section>
+
+        <!-- 支付方式 -->
+        <section class="checkout-card">
+          <div class="checkout-card__head"><span class="step">4</span><h2>支付方式</h2><span>本页为纯前端模拟，不涉及真实支付</span></div>
+          <div class="pay-list">
+            <label class="pay-option"><input type="radio" name="pay" value="微信支付" checked>
+              <span data-icon="wechat"></span><span class="pay-option__text"><b>微信支付</b><span>扫码后自动确认</span></span></label>
+            <label class="pay-option"><input type="radio" name="pay" value="支付宝">
+              <span data-icon="alipay"></span><span class="pay-option__text"><b>支付宝</b><span>跳转模拟收银台</span></span></label>
+            <label class="pay-option"><input type="radio" name="pay" value="货到付款">
+              <span data-icon="truck"></span><span class="pay-option__text"><b>货到付款</b><span>仅呼和浩特市区支持</span></span></label>
+          </div>
+        </section>
+
+        <!-- 发票 -->
+        <section class="checkout-card">
+          <div class="checkout-card__head"><span class="step">5</span><h2>发票</h2><span>可选</span></div>
+          <label class="check"><input type="checkbox" id="need-invoice" name="needInvoice"><span>需要开具发票</span></label>
+          <div id="invoice-fields" hidden style="margin-top:14px">
+            <div class="form-grid">
+              <div class="field">
+                <label for="invoice-title">发票抬头</label>
+                <input class="input" id="invoice-title" name="invoiceTitle" type="text" placeholder="公司名称或个人姓名" maxlength="40">
+              </div>
+              <div class="field">
+                <label for="invoice-tax">税号</label>
+                <input class="input" id="invoice-tax" name="invoiceTax" type="text" placeholder="15–20 位纳税人识别号" maxlength="20">
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 订单摘要 -->
+      <aside>
+        <div class="summary-card">
+          <h2>订单摘要</h2>
+          <div id="checkout-items"></div>
+          <div class="summary-row"><span>商品金额</span><b id="co-subtotal">¥0</b></div>
+          <div class="summary-row"><span>运费</span><b id="co-ship">¥0</b></div>
+          <div class="summary-row summary-row--discount"><span>优惠</span><b id="co-discount">-¥0</b></div>
+          <button class="coupon-row" type="button" id="co-coupon">
+            <span>优惠券</span><b id="co-coupon-label">暂无可用</b>
+            <span aria-hidden="true" style="margin-left:auto">›</span>
+          </button>
+          <div class="summary-divider"></div>
+          <div class="summary-total"><span>应付总额</span><strong id="co-total">¥0</strong></div>
+          <div class="checkout-submit">
+            <button class="btn btn--primary btn--lg" type="submit" id="submit-order">提交订单</button>
+            <p>提交即表示同意《花野服务条款》与《退换说明》（教学演示，不产生真实交易）</p>
+          </div>
+        </div>
+      </aside>
+    </form>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../data/seed.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/ui.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "name": "花野 FLORA · 网上花店",
+  "short_name": "花野",
+  "description": "把今天的心情，包成一束花。呼和浩特同城三小时达的日常花店。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FBF7F3",
+  "theme_color": "#D3456A",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "全部花束",
+      "short_name": "挑花",
+      "url": "./pages/list.html",
+      "icons": [{ "src": "assets/img/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "按场合挑",
+      "short_name": "场合",
+      "url": "./pages/occasion.html",
+      "icons": [{ "src": "assets/img/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

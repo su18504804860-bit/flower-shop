@@ -1,0 +1,8 @@
+[
+  { "id": "love", "name": "送恋人", "en": "For Love", "subtitle": "不用说出口的那句", "img": "assets/img/occasions/love.jpg", "desc": "告白、约会、道歉。红玫瑰与花盒，怎么送都不会错。", "order": 1 },
+  { "id": "mom", "name": "送妈妈", "en": "For Mom", "subtitle": "她也值得被宠一次", "img": "assets/img/occasions/mom.jpg", "desc": "香槟玫瑰、蝴蝶兰。不俗气，也不用她费心打理。", "order": 2 },
+  { "id": "friend", "name": "送朋友", "en": "For Friend", "subtitle": "恭喜，或者抱抱", "img": "assets/img/occasions/friend.jpg", "desc": "毕业、升职、搬家、失恋。花比语言先到。", "order": 3 },
+  { "id": "self", "name": "宠爱自己", "en": "For Me", "subtitle": "一个人的房间也要好看", "img": "assets/img/occasions/self.jpg", "desc": "干花、郁金香、洋桔梗。免打理，能放很久。", "order": 4 },
+  { "id": "anniversary", "name": "纪念日", "en": "Anniversary", "subtitle": "把时间停住", "img": "assets/img/occasions/anniversary.jpg", "desc": "永生花、白玫瑰。适合三周年、领证、求婚。", "order": 5 },
+  { "id": "biz", "name": "开业商务", "en": "Business", "subtitle": "场面上的事，别掉链子", "img": "assets/img/occasions/biz.jpg", "desc": "花篮、兰花。可定制店名与祝词，上午送达摆好。", "order": 6 }
+]

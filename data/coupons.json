@@ -1,0 +1,5 @@
+[
+  { "id": "C1", "name": "满 199 减 20", "type": "threshold", "threshold": 199, "value": 20, "scope": "all", "desc": "全场通用，不与其他满减同享", "color": "#D8446B" },
+  { "id": "C2", "name": "新客首单 9 折", "type": "percent", "threshold": 0, "value": 10, "scope": "all", "maxDiscount": 30, "desc": "注册后首单可用，最高减 30 元", "color": "#2F5145" },
+  { "id": "C3", "name": "满 299 减 50", "type": "threshold", "threshold": 299, "value": 50, "scope": "all", "desc": "大束花与礼盒更划算", "color": "#C7A469" }
+]

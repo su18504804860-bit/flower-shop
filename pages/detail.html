@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>花束详情 · 花野 FLORA</title>
+  <meta name="description" content="花野 FLORA 花束详情：花材清单、规格与价格、图文介绍、花艺师手绑视频、花语电台音频、真实评价与相关推荐。">
+  <meta name="theme-color" content="#FBF7F3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="../assets/css/static.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span aria-hidden="true">/</span>
+      <a href="list.html">全部花束</a><span aria-hidden="true">/</span>
+      <em id="crumb-name">花束详情</em>
+    </nav>
+
+    <div id="detail-root">
+      <!-- 画廊 -->
+      <section class="detail-grid" aria-label="商品信息">
+        <div class="gallery">
+          <div class="gallery__main" id="gallery-main" role="button" tabindex="0" aria-label="点击查看大图">
+            <img id="gallery-img" src="../assets/img/products/rose-red.jpg" alt="花束主图" width="760" height="1013">
+            <span class="gallery__zoom" aria-hidden="true" data-icon="search"></span>
+          </div>
+          <div class="gallery__thumbs" id="gallery-thumbs" role="tablist" aria-label="商品图片切换"></div>
+        </div>
+
+        <div class="detail-info">
+          <div class="detail-info__badges" id="detail-badges"></div>
+          <h1 id="detail-name">午夜胭脂</h1>
+          <p class="detail-info__sub" id="detail-sub">33 枝深红玫瑰 · 告白的主场</p>
+          <div class="detail-info__rate" id="detail-rate"></div>
+
+          <div class="price-box" id="price-box">
+            <strong id="price-main">¥399</strong>
+            <del id="price-old">¥499</del>
+            <span class="price-box__save" id="price-save">省 ¥100</span>
+            <span class="price-box__tip" id="price-tip">含包装与手写卡片 · 满 199 免运费</span>
+          </div>
+
+          <div class="spec-group">
+            <span class="spec-group__title" id="spec-title">规格</span>
+            <div class="spec-list" id="spec-list" role="group" aria-label="选择规格"></div>
+          </div>
+
+          <div class="qty-row">
+            <span class="spec-group__title">数量</span>
+            <div class="stepper">
+              <button type="button" id="qty-minus" aria-label="减少数量" data-icon="minus"></button>
+              <label class="sr-only" for="qty-input">购买数量</label>
+              <input id="qty-input" type="number" value="1" min="1" max="36" inputmode="numeric">
+              <button type="button" id="qty-plus" aria-label="增加数量" data-icon="plus"></button>
+            </div>
+            <span class="qty-row__stock" id="stock-tip">现货 36 束 · 今日 18:00 前下单可当天送达</span>
+          </div>
+
+          <div class="buy-row">
+            <button class="btn btn--cart" type="button" id="add-cart">加入购物车</button>
+            <button class="btn btn--primary" type="button" id="buy-now">立即购买</button>
+            <button class="wish-btn" type="button" id="detail-wish" aria-label="收藏这束花" aria-pressed="false" data-icon="heart"></button>
+          </div>
+
+          <div class="delivery-box">
+            <div class="delivery-box__row"><span data-icon="truck"></span><b>同城 3 小时达</b><span>呼和浩特市区 · 09:00–21:00</span></div>
+            <div class="delivery-box__row"><span data-icon="leaf"></span><b>当日鲜切</b><span>花材当日到店，隔夜花不上架</span></div>
+            <div class="delivery-box__row"><span data-icon="gift"></span><b>免费贺卡</b><span>下单时可留言，花艺师手写</span></div>
+          </div>
+
+          <ul class="service-list">
+            <li><span data-icon="shield"></span>48 小时不满意重做</li>
+            <li><span data-icon="clock"></span>可指定送达时间段</li>
+            <li><span data-icon="check"></span>花艺师手绑 · 附养护卡</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 详情内容 -->
+      <section class="detail-sections" id="detail-sections" aria-labelledby="detail-desc-title">
+        <div class="section-head reveal">
+          <div class="section-head__main">
+            <p class="eyebrow">About this bouquet</p>
+            <h2 id="detail-desc-title">这束花，是怎么来的</h2>
+          </div>
+        </div>
+
+        <div class="story-grid reveal">
+          <div class="story-grid__copy" id="story-copy"></div>
+          <figure class="story-grid__img">
+            <img id="story-img" src="../assets/img/products/rose-red-detail-1.jpg" alt="花束细节" width="800" height="800" loading="lazy">
+            <figcaption id="story-caption">花头特写 · 花野工作室</figcaption>
+          </figure>
+        </div>
+
+        <h3 style="margin:32px 0 14px;font-size:1.0625rem" class="reveal">材料与规格</h3>
+        <table class="info-table reveal">
+          <tbody id="info-table"></tbody>
+        </table>
+
+        <div class="media-grid reveal" style="margin-top:32px">
+          <!-- 视频 -->
+          <article class="media-card">
+            <div class="player">
+              <video id="craft-video" poster="../assets/img/products/rose-red-detail-2.jpg" preload="metadata" playsinline muted>
+                <source src="../assets/media/atelier.mp4" type="video/mp4">
+                你的浏览器不支持 HTML5 视频。
+              </video>
+              <div class="player__control">
+                <button class="player__btn" type="button" id="video-toggle" aria-label="播放视频" data-icon="play"></button>
+                <div class="player__bar" id="video-bar" role="slider" aria-label="视频进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                  <div class="player__progress" id="video-progress"></div>
+                </div>
+                <span class="player__time" id="video-time">0:00</span>
+                <button class="player__btn" type="button" id="video-mute" aria-label="取消静音" data-icon="volume"></button>
+              </div>
+            </div>
+            <div class="media-card__body">
+              <b>店内氛围 · 短片记录</b>
+              <span>晨光、包装纸与刚剪下的花枝，8 秒的记录。</span>
+            </div>
+          </article>
+
+          <!-- 音频 -->
+          <article class="media-card">
+            <div class="audio-player">
+              <div class="audio-player__cover" data-icon="volume"></div>
+              <div class="audio-player__mid">
+                <b>店内环境声 · 32 秒</b>
+                <div class="audio-player__track" id="audio-track" role="slider" aria-label="音频进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                  <div class="audio-player__fill" id="audio-fill"></div>
+                </div>
+              </div>
+              <span class="audio-player__time" id="audio-time">0:00</span>
+              <button class="player__btn" type="button" id="audio-btn" aria-label="播放店内环境声" data-icon="play"></button>
+            </div>
+            <audio id="audio-el" preload="metadata">
+              <source src="../assets/media/flower-radio.mp3" type="audio/mpeg">
+              你的浏览器不支持 HTML5 音频。
+            </audio>
+            <div class="media-card__body">
+              <b>剪枝、撕包装纸、热水壶的细响</b>
+              <span>戴上耳机听一会儿，像在店里等一束花。</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 评价 -->
+        <h3 style="margin:36px 0 14px;font-size:1.0625rem" class="reveal">买家评价</h3>
+        <div class="reviews reveal">
+          <div class="review-summary">
+            <div>
+              <div class="review-summary__score"><b id="score-num">4.9</b><span style="font-size:.75rem;color:var(--ink-3)">/ 5</span></div>
+              <div id="score-stars" style="margin:6px 0"></div>
+              <p style="font-size:.75rem"><span id="review-count">0</span> 条评价 · 已验证购买</p>
+            </div>
+            <div class="review-summary__bars rate-bars" id="rate-bars"></div>
+          </div>
+          <div>
+            <div class="review-list" id="review-list"></div>
+            <button class="btn btn--ghost btn--sm" type="button" id="write-review" style="margin-top:14px">写一条评价</button>
+          </div>
+        </div>
+
+        <!-- 相关推荐 -->
+        <section class="related reveal" aria-labelledby="related-title">
+          <div class="section-head">
+            <div class="section-head__main">
+              <p class="eyebrow">You may also like</p>
+              <h2 id="related-title" style="font-size:1.5rem">看过这束的人，也在看</h2>
+            </div>
+            <a class="section-link" href="list.html">全部花束<span data-icon="arrow-right"></span></a>
+          </div>
+          <div class="p-grid" id="related-grid"></div>
+        </section>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- 移动端购买栏 -->
+<div class="buy-bar" id="buy-bar" hidden>
+  <div class="buy-bar__price"><b id="bar-price">¥399</b><span id="bar-spec">标准束</span></div>
+  <button class="btn btn--cart" type="button" id="bar-add">加购物车</button>
+  <button class="btn btn--primary" type="button" id="bar-buy">立即购买</button>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../data/seed.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/ui.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/detail.js"></script>
+</body>
+</html>

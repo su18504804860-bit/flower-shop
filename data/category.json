@@ -1,0 +1,10 @@
+[
+  { "id": "rose", "name": "玫瑰", "en": "Rose", "icon": "rose", "desc": "经典但不过时", "cover": "assets/img/products/rose-red.jpg", "order": 1 },
+  { "id": "tulip", "name": "郁金香", "en": "Tulip", "icon": "tulip", "desc": "会继续长高的花", "cover": "assets/img/products/tulip.jpg", "order": 2 },
+  { "id": "sunflower", "name": "向日葵", "en": "Sunflower", "icon": "sun", "desc": "治愈系首选", "cover": "assets/img/products/sunflower.jpg", "order": 3 },
+  { "id": "mixed", "name": "混搭花束", "en": "Mixed", "icon": "mixed", "desc": "花艺师自由发挥", "cover": "assets/img/products/lisianthus.jpg", "order": 4 },
+  { "id": "preserved", "name": "永生花", "en": "Preserved", "icon": "preserved", "desc": "不会凋谢的礼物", "cover": "assets/img/products/preserved-rose.jpg", "order": 5 },
+  { "id": "box", "name": "花盒礼盒", "en": "Gift Box", "icon": "gift", "desc": "拎着就能送", "cover": "assets/img/products/flower-box.jpg", "order": 6 },
+  { "id": "green", "name": "绿植兰花", "en": "Plants", "icon": "leaf", "desc": "送长辈体面", "cover": "assets/img/products/orchid.jpg", "order": 7 },
+  { "id": "basket", "name": "开业花篮", "en": "Basket", "icon": "basket", "desc": "撑得住门面", "cover": "assets/img/products/opening-basket.jpg", "order": 8 }
+]

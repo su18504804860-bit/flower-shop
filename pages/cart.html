@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>购物车 · 花野 FLORA</title>
+  <meta name="description" content="花野 FLORA 购物车：增减数量、删除商品、优惠券与运费计算，数据保存在本地，刷新不丢失。">
+  <meta name="theme-color" content="#FBF7F3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="../assets/css/static.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span aria-hidden="true">/</span><em>购物车</em>
+    </nav>
+
+    <div class="page-head">
+      <h1>购物车</h1>
+      <p>加进去的花会留在这里，换设备也不会丢——本机浏览器内保存。</p>
+    </div>
+
+    <div class="cart-layout">
+      <div>
+        <section class="cart-panel" aria-label="购物车商品">
+          <div class="cart-panel__head">
+            <label class="check"><input type="checkbox" id="check-all" checked><span>全选</span></label>
+            <button class="cart-panel__clear" type="button" id="clear-cart">清空购物车</button>
+          </div>
+          <div id="cart-list"></div>
+        </section>
+
+        <section class="section section--tight" id="cart-recommend" hidden></section>
+      </div>
+
+      <aside>
+        <div class="summary-card">
+          <h2>订单摘要</h2>
+          <div class="summary-row"><span>商品金额</span><b id="sum-subtotal">¥0</b></div>
+          <div class="summary-row"><span>运费</span><b id="sum-ship">¥0</b></div>
+          <div class="summary-row summary-row--discount"><span>优惠</span><b id="sum-discount">-¥0</b></div>
+
+          <div class="free-ship-bar">
+            <p id="free-ship-text">再买 ¥199 免运费</p>
+            <div class="free-ship-bar__track"><div class="free-ship-bar__fill" id="free-ship-fill" style="width:0"></div></div>
+          </div>
+
+          <button class="coupon-row" type="button" id="coupon-row">
+            <span>优惠券</span><b id="coupon-label">暂无可用</b>
+            <span aria-hidden="true" style="margin-left:auto">›</span>
+          </button>
+
+          <div class="summary-divider"></div>
+          <div class="summary-total"><span>应付总额</span><strong id="sum-total">¥0</strong></div>
+
+          <button class="btn btn--primary btn--block" type="button" id="go-checkout">去结算</button>
+          <a class="btn btn--ghost btn--block" href="list.html">继续挑花</a>
+          <p style="font-size:.6875rem;color:var(--ink-3);text-align:center">价格含包装与贺卡 · 支持 48 小时不满意重做</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../data/seed.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/ui.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 · 花野 FLORA</title>
+  <meta name="description" content="登录花野 FLORA，同步本机的收货地址、订单与收藏。">
+  <meta name="theme-color" content="#FBF7F3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23D3456A'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23fff'/%3E%3Ccircle cx='16' cy='8.6' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='16' cy='23.4' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='8.6' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3Ccircle cx='23.4' cy='16' r='3' fill='%23fff' opacity='.75'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/shop.css">
+  <link rel="stylesheet" href="../assets/css/static.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <script>
+    try {
+      var t = localStorage.getItem('fy_theme');
+      var m = t ? JSON.parse(t) : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', m);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<div class="auth-page">
+  <aside class="auth-visual" aria-hidden="true">
+    <img src="../assets/img/banner/hero-1.jpg" alt="" width="1400" height="788">
+    <div class="auth-visual__copy">
+      <p>“花不是节日限定。<br>周三下班路过，也该有一束。”</p>
+      <span>FLORA · HUHHOT · EST. 2021</span>
+    </div>
+  </aside>
+
+  <main class="auth-main" id="main">
+    <div class="auth-card">
+      <div class="auth-card__brand">
+        <a class="brand" href="../index.html" aria-label="花野 FLORA 首页">
+          <span class="brand__mark" data-icon="logo"></span>
+          <span class="brand__text"><b>花野</b><i>FLORA</i></span>
+        </a>
+      </div>
+
+      <h1>欢迎回来</h1>
+      <p>登录后能保存收货地址、查看订单、同步收藏与浏览记录。</p>
+
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="phone">手机号</label>
+          <input class="input" id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="username" placeholder="注册时使用的手机号" required maxlength="11">
+        </div>
+        <div class="field">
+          <label for="password">密码</label>
+          <div class="password-wrap">
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="至少 6 位" required minlength="6">
+            <button class="password-toggle" type="button" id="pwd-toggle" aria-label="显示密码">显示</button>
+          </div>
+        </div>
+
+        <div class="form-split">
+          <label class="check"><input type="checkbox" id="remember" name="remember"><span>记住我的手机号</span></label>
+          <a href="help.html#faq-password">忘记密码？</a>
+        </div>
+
+        <button class="btn btn--primary btn--lg" type="submit" id="login-submit" style="width:100%">登录</button>
+        <p style="font-size:.6875rem;color:var(--ink-3);margin-top:12px;text-align:center">登录信息与密码哈希只保存在这台设备的 localStorage，不会上传。</p>
+      </form>
+
+      <div class="auth-switch">还没有账号？<a href="register.html">注册一个</a></div>
+      <div class="auth-switch" style="margin-top:8px"><button class="btn btn--ghost btn--sm" type="button" id="demo-login">用演示账号直接进入</button></div>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../data/seed.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/ui.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/search.js"></script>
+<script src="../assets/js/auth.js"></script>
+</body>
+</html>
