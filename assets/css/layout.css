@@ -618,3 +618,6 @@
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
+
+/* base.css 的 p 颜色会盖过继承色，这里单独提亮数据卡说明文字 */
+.hero__aside p { color: rgba(255, 255, 255, .9); }
