@@ -5,7 +5,7 @@
     "eyebrow": "SAME-DAY DELIVERY · 呼和浩特",
     "title": "给平凡的一天，\n加一点浪漫",
     "text": "不是只有节日才值得买花。加班后的自己、搬家的朋友、妈妈普通的周三，都值得一束刚剪下来的新鲜。",
-    "cta": { "label": "挑一束今日花单", "href": "list.html" },
+    "cta": { "label": "挑一束今日花单", "href": "pages/list.html" },
     "tone": "light"
   },
   {
@@ -14,7 +14,7 @@
     "eyebrow": "FOR YOUR DESK · 桌面花",
     "title": "花不止是礼物，\n是生活的一部分",
     "text": "花盒、桌面小花、每周一束。把「生活」这件事，往好看的方向挪一点。",
-    "cta": { "label": "看桌面花与花盒", "href": "list.html?categoryId=box" },
+    "cta": { "label": "看桌面花与花盒", "href": "pages/list.html?categoryId=box" },
     "tone": "light"
   },
   {
@@ -23,7 +23,7 @@
     "eyebrow": "THE ONE · 告白与纪念日",
     "title": "重要的人，\n值得一束红玫瑰",
     "text": "准备了很久的那句话，交给 33 枝深红。花艺师手绑，当日鲜切，送到手上还带着凉意。",
-    "cta": { "label": "看告白系列", "href": "list.html?occasion=love" },
+    "cta": { "label": "看告白系列", "href": "pages/list.html?occasion=love" },
     "tone": "dark"
   }
 ]

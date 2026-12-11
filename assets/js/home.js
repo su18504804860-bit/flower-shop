@@ -10,6 +10,15 @@
   let slides = [];
   let banners = [];
 
+  /* 轮播 CTA 兜底：后台可能只写了 "list.html" 这类相对文件，
+     首页在站点根目录，直接拼会 404，这里统一补上 pages/ 前缀 */
+  function resolveCta(href) {
+    const h = (href || '').trim();
+    if (!h) return 'pages/list.html';
+    if (/^(https?:)?\/\//i.test(h) || h.charAt(0) === '/' || h.indexOf('pages/') === 0 || h.charAt(0) === '#') return h;
+    return 'pages/' + h;
+  }
+
   function setSlide(i) {
     if (!slides.length) return;
     current = (i + slides.length) % slides.length;
@@ -23,7 +32,7 @@
     if (eyebrow) eyebrow.textContent = b.eyebrow || '';
     if (text) text.textContent = b.text || '';
     if (cta && b.cta) {
-      cta.setAttribute('href', b.cta.href || 'pages/list.html');
+      cta.setAttribute('href', resolveCta(b.cta.href));
       cta.innerHTML = FY.ui.escapeHtml(b.cta.label) + '<span aria-hidden="true">→</span>';
     }
     $$('.hero__dot').forEach((d, idx) => {
