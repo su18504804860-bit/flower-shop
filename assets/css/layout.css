@@ -315,7 +315,7 @@
   display: none;
   flex-direction: column;
   gap: 12px;
-  color: rgba(255, 255, 255, .8);
+  color: rgba(255, 255, 255, .92);
   font-size: .8125rem;
   text-align: right;
 }
@@ -611,8 +611,8 @@
 
 /* 首屏右侧数据：加深色薄玻璃底，保证在亮背景上可读 */
 .hero__aside {
-  background: rgba(16, 24, 20, .30);
-  border: 1px solid rgba(255, 255, 255, .16);
+  background: rgba(16, 24, 20, .48);
+  border: 1px solid rgba(255, 255, 255, .20);
   border-radius: var(--r);
   padding: 16px 20px;
   -webkit-backdrop-filter: blur(8px);
