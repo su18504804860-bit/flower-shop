@@ -154,7 +154,7 @@
     }
     const img = $('#story-img'), cap = $('#story-caption');
     if (img && p.galleryUrls && p.galleryUrls[1]) img.src = p.galleryUrls[1];
-    if (cap) cap.textContent = p.name + ' · 花头与包装细节，花野工作室实拍';
+    if (cap) cap.textContent = p.name + ' · 花头与包装细节，花啦啦工作室实拍';
 
     const table = $('#info-table');
     if (table) {
@@ -337,7 +337,7 @@
       P = d.products.find(x => x.id === id) || d.products[0];
       if (!P) { location.href = 'list.html'; return; }
 
-      document.title = P.name + ' · ' + P.subtitle + ' · 花野 FLORA';
+      document.title = P.name + ' · ' + P.subtitle + ' · 花啦啦 HUALALA';
       const crumb = $('#crumb-name');
       if (crumb) crumb.textContent = P.name;
 

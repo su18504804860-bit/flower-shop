@@ -17,3 +17,5 @@ web-frontend-project_*.zip
 
 # 作业交付物（报告 / PPT / 日志含学号，仅本地提交，不上传公开仓库）
 deliverables/
+_seed.html
+_preview/

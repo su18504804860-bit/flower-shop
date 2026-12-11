@@ -51,7 +51,7 @@
     if (t) t.textContent = title;
     if (d) d.textContent = desc;
     if (crumb) crumb.textContent = title;
-    document.title = title + ' · 花野 FLORA';
+    document.title = title + ' · 花啦啦 HUALALA';
   }
 
   /* ---------- 筛选面板 ---------- */

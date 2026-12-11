@@ -8,7 +8,7 @@
   'use strict';
   const $ = FY.ui.qs;
   const USERS_KEY = 'fy_users';
-  const SALT = 'flora-2026|';
+  const SALT = 'hualala-2026|';
 
   function users() {
     const l = FY.store.read(USERS_KEY, []);
@@ -112,7 +112,7 @@
       const USER = { phone: '13800138000', nickname: '苏萌' };
       let u = users().find(x => x.phone === USER.phone);
       if (!u) {
-        u = { id: FY.store.uid('u'), nickname: USER.nickname, phone: USER.phone, hash: await hashPwd('flora123'), createdAt: new Date().toISOString(), demo: true };
+        u = { id: FY.store.uid('u'), nickname: USER.nickname, phone: USER.phone, hash: await hashPwd('hualala123'), createdAt: new Date().toISOString(), demo: true };
         const list = users(); list.push(u); saveUsers(list);
       }
       doLogin(u);

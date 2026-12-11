@@ -6,7 +6,7 @@
  *   3. data/*.json：network-first（保证后台发布后前端拿到新数据）
  * 注意：只在 http(s) / localhost 下生效，file:// 直接打开时自动跳过
  * ============================================================ */
-const VERSION = 'flora-v1.0.0';
+const VERSION = 'hualala-v1.0.2';
 const CORE_CACHE = 'flora-core-' + VERSION;
 const RUNTIME_CACHE = 'flora-runtime-' + VERSION;
 

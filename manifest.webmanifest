@@ -1,6 +1,6 @@
 {
-  "name": "花野 FLORA · 网上花店",
-  "short_name": "花野",
+  "name": "花啦啦 HUALALA · 网上花店",
+  "short_name": "花啦啦",
   "description": "把今天的心情，包成一束花。呼和浩特同城三小时达的日常花店。",
   "lang": "zh-CN",
   "dir": "ltr",
@@ -9,7 +9,7 @@
   "id": "./index.html",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#FBF7F3",
+  "background_color": "#FAF6EE",
   "theme_color": "#D3456A",
   "categories": ["shopping", "lifestyle"],
   "icons": [

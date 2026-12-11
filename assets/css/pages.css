@@ -85,7 +85,7 @@
   padding: 9px 14px;
   border-radius: 99px;
   background: rgba(255, 255, 255, .92);
-  color: #1C1818;
+  color: #1D2420;
   font-size: .75rem;
   font-weight: 600;
   cursor: pointer;
@@ -137,7 +137,7 @@
   color: #fff;
   transition: all .25s var(--ease);
 }
-.scene-card:hover .scene-card__arrow { background: #fff; color: #1C1818; transform: rotate(0) scale(1.05); }
+.scene-card:hover .scene-card__arrow { background: #fff; color: #1D2420; transform: rotate(0) scale(1.05); }
 .scene-card__arrow .icon { width: 16px; height: 16px; transform: rotate(-45deg); }
 
 .review-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
@@ -187,8 +187,8 @@
   color: #fff;
 }
 .newsletter__form .input::placeholder { color: rgba(255, 255, 255, .55); }
-.newsletter__form .btn--primary { background: #fff; color: #1C1818; box-shadow: none; }
-.newsletter__form .btn--primary:hover { background: #FBE7EC; }
+.newsletter__form .btn--primary { background: #fff; color: #1D2420; box-shadow: none; }
+.newsletter__form .btn--primary:hover { background: #E3F0E8; }
 .newsletter__ok { font-size: .8125rem; color: #fff; display: flex; align-items: center; gap: 6px; }
 
 /* ================= 列表页 ================= */
@@ -279,7 +279,7 @@
   display: grid; place-items: center;
   border-radius: 50%;
   background: rgba(255, 255, 255, .9);
-  color: #1C1818;
+  color: #1D2420;
   pointer-events: none;
 }
 .gallery__thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }

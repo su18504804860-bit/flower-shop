@@ -176,7 +176,7 @@
         content: '<div class="player"><video controls autoplay playsinline poster="' + FY.api.asset('assets/img/banner/hero-2.jpg') + '">' +
           '<source src="' + FY.api.asset('assets/media/atelier.mp4') + '" type="video/mp4">' +
           '你的浏览器不支持视频播放。</video></div>' +
-          '<p style="font-size:.75rem;color:var(--ink-3);margin-top:10px">拍摄于花野工作室 · 晨间备花（AIGC 演示素材，8 秒）</p>'
+          '<p style="font-size:.75rem;color:var(--ink-3);margin-top:10px">拍摄于花啦啦工作室 · 晨间备花（AIGC 演示素材，8 秒）</p>'
       });
     });
   }

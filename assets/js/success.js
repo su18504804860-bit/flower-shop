@@ -23,7 +23,7 @@
       return;
     }
 
-    document.title = '下单成功 · ' + order.orderNo + ' · 花野 FLORA';
+    document.title = '下单成功 · ' + order.orderNo + ' · 花啦啦 HUALALA';
     const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
     set('#s-order-no', order.orderNo);
     set('#s-time', fmtTime(order.createdAt));

@@ -72,7 +72,7 @@
           '<button class="p-card__wish' + (wished ? ' is-on' : '') + '" type="button" data-wish="' + p.id + '" aria-label="收藏 ' + escapeHtml(p.name) + '" aria-pressed="' + wished + '">' + icon('heart') + '</button>' +
         '</div>' +
         '<div class="p-card__body">' +
-          '<div class="p-card__meta">' + (p.categoryName ? '<span>' + escapeHtml(p.categoryName) + '</span>' : '<span>花野严选</span>') +
+          '<div class="p-card__meta">' + (p.categoryName ? '<span>' + escapeHtml(p.categoryName) + '</span>' : '<span>花啦啦严选</span>') +
             '<span class="p-card__rate">' + stars(p.rating, 'sm') + '<em>' + p.rating + '</em></span>' +
           '</div>' +
           '<h3 class="p-card__name"><a href="' + href + '">' + highlight(p.name, kw) + '</a></h3>' +

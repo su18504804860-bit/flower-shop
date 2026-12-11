@@ -20,7 +20,7 @@
   let TAB = 'overview';
   let orderFilter = '全部';
 
-  const catName = p => p.categoryName || ((DATA.categories || []).find(c => c.id === p.categoryId) || {}).name || '花野精选';
+  const catName = p => p.categoryName || ((DATA.categories || []).find(c => c.id === p.categoryId) || {}).name || '花啦啦精选';
   const findProduct = id => (DATA.products || []).find(p => p.id === id);
   const maskPhone = ph => String(ph || '').replace(/^(1\d{2})\d{4}(\d{4})$/, '$1****$2');
 
@@ -105,7 +105,7 @@
     const latest = orders[0];
 
     return '<section class="panel">' +
-        '<div class="panel__head"><h2>你好，' + esc(u.nickname) + '</h2><span>这是你在花野的第 ' + (orders.length ? orders.length + ' 次下单' : '一段新开始') + '</span></div>' +
+        '<div class="panel__head"><h2>你好，' + esc(u.nickname) + '</h2><span>这是你在花啦啦的第 ' + (orders.length ? orders.length + ' 次下单' : '一段新开始') + '</span></div>' +
         (guest ? '<p class="guest-tip">' + FY.icon('user') + '当前展示的是本机数据（订单、收藏、地址都在这台设备上）。<a href="login.html?redirect=user.html">登录</a>后可同步昵称与地址。</p>' : '') +
         '<div class="user-stats">' +
           '<div class="user-stat"><b>' + orders.length + '</b><span>订单</span></div>' +
@@ -370,7 +370,7 @@
           if (idx > -1) { users[idx].nickname = nick; FY.store.write('fy_users', users); }
           FY.ui.toast('昵称已更新', 'success');
           renderNav();
-          $('#user-title').textContent = '我的花野';
+          $('#user-title').textContent = '我的花啦啦';
           break;
         }
         case 'theme': {

@@ -1,4 +1,4 @@
-# 花野 FLORA · 网上花店（纯静态网站）
+# 花啦啦 HUALALA · 网上花店（纯静态网站）
 
 > 把今天的心情，包成一束花。
 
@@ -28,7 +28,7 @@ python tools/devserver.py 8099      # 需 Python 3
 
 ### 演示账号
 
-- 手机号 `13800138000`，密码 `flora123`（也可在登录页点「用演示账号直接进入」）
+- 手机号 `13800138000`，密码 `hualala123`（也可在登录页点「用演示账号直接进入」）
 - 未登录也能看订单、收藏、地址、浏览记录——这些是**本机数据**，登录后昵称与地址随之同步保存
 
 ---
@@ -47,7 +47,7 @@ flower-shop/
 │  ├─ user.html                个人中心（概览 / 订单 / 收藏 / 地址 / 浏览记录 / 设置）
 │  ├─ login.html register.html 登录 / 注册（密码哈希 + token）
 │  ├─ occasion.html            按场合挑花
-│  ├─ about.html               关于花野
+│  ├─ about.html               关于花啦啦
 │  ├─ help.html                帮助中心（18 条 FAQ + 搜索）
 │  ├─ contact.html             联系我们（门店信息 + 手绘示意地图）
 │  └─ admin.html               模拟后台（商品 / 分类 / 轮播 CRUD + 发布 + 导出）
@@ -126,7 +126,7 @@ heat = 浏览量 × 0.2 + 销量 × 1.5 + 收藏量 × 1.2
 
 ### 5. PWA 与离线
 
-- `manifest.webmanifest`：名称、主题色 `#CC3559`、`standalone`、192/512/maskable 图标、两个 shortcuts
+- `manifest.webmanifest`：名称、主题色 `#1F6B54`、`standalone`、192/512/maskable 图标、两个 shortcuts
 - `sw.js`：**网络优先 → 断网回退缓存 → 导航回退 index.html**，预缓存 14 个页面 + 全部 CSS/JS + 首屏图
 - 仅在 `https` 或 `localhost` 注册（`app.js` 的 `registerSW`），双击模式自动跳过
 

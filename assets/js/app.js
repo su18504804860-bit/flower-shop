@@ -13,14 +13,14 @@
     document.documentElement.setAttribute('data-theme', mode);
     FY.store.theme.set(mode);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', mode === 'dark' ? '#121011' : '#FBF7F3');
+    if (meta) meta.setAttribute('content', mode === 'dark' ? '#101512' : '#FAF6EE');
     const btn = $('#theme-toggle');
     if (btn) {
-      btn.innerHTML = icon(mode === 'dark' ? 'sun' : 'moon');
-      btn.setAttribute('aria-label', mode === 'dark' ? '切换到浅色模式' : '切换到深色模式');
-      btn.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+      btn.setAttribute('data-state', mode === 'dark' ? 'dark' : 'light');
+      btn.setAttribute('aria-checked', mode === 'dark' ? 'true' : 'false');
+      btn.setAttribute('aria-label', mode === 'dark' ? '切换到日间模式' : '切换到夜间模式');
     }
-    if (!silent) FY.ui.toast(mode === 'dark' ? '已切换到深色模式' : '已切换到浅色模式', 'info');
+    if (!silent) FY.ui.toast(mode === 'dark' ? '已切换到夜间模式' : '已切换到日间模式', 'info');
   }
 
   /* ---------------- 头尾 ---------------- */
@@ -48,15 +48,15 @@
       '</div>' +
       '<header class="site-header" id="sticky-header">' +
         '<div class="container header__inner">' +
-          '<a class="brand" href="' + home + '" aria-label="花野 FLORA 首页">' +
+          '<a class="brand" href="' + home + '" aria-label="花啦啦 HUALALA 首页">' +
             '<span class="brand__mark">' + icon('logo') + '</span>' +
-            '<span class="brand__text"><b>花野</b><i>FLORA</i></span>' +
+            '<span class="brand__text"><b>花啦啦</b><i>HUALALA</i></span>' +
           '</a>' +
           '<nav class="nav" id="primary-nav" aria-label="主导航">' +
             navLink(home, '首页', 'index') +
             navLink(list, '全部花束', 'list') +
             navLink(occ, '按场合挑', 'occasion') +
-            navLink(ROOT + 'pages/about.html', '关于花野', 'about') +
+            navLink(ROOT + 'pages/about.html', '关于花啦啦', 'about') +
             navLink(ROOT + 'pages/help.html', '帮助中心', 'help') +
           '</nav>' +
           '<div class="header__actions">' +
@@ -69,7 +69,13 @@
               '</form>' +
               '<div class="search__suggest" id="search-suggest" role="listbox" aria-label="搜索联想" hidden></div>' +
             '</div>' +
-            '<button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深色模式" aria-pressed="false"></button>' +
+            '<button class="theme-switch" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="切换夜间模式" data-state="light">' +
+              '<span class="theme-switch__track">' +
+                '<span class="theme-switch__ico theme-switch__ico--sun">' + icon('sun') + '</span>' +
+                '<span class="theme-switch__ico theme-switch__ico--moon">' + icon('moon') + '</span>' +
+              '</span>' +
+              '<span class="theme-switch__thumb"></span>' +
+            '</button>' +
             '<a class="icon-btn header__wish" href="' + ROOT + 'pages/user.html?tab=wish" aria-label="我的收藏">' + icon('heart') +
               (wishCount ? '<span class="badge">' + wishCount + '</span>' : '') + '</a>' +
             '<a class="icon-btn header__cart" href="' + ROOT + 'pages/cart.html" aria-label="购物车">' + icon('cart') +
@@ -91,7 +97,7 @@
           '<div class="footer__brand">' +
             '<a class="brand brand--footer" href="' + ROOTL + 'index.html">' +
               '<span class="brand__mark">' + icon('logo') + '</span>' +
-              '<span class="brand__text"><b>花野</b><i>FLORA</i></span>' +
+              '<span class="brand__text"><b>花啦啦</b><i>HUALALA</i></span>' +
             '</a>' +
             '<p>把情绪包成一束花。当日鲜切、手绑、同城三小时达——花不该只在节日出现。</p>' +
             '<div class="footer__social">' +
@@ -119,7 +125,7 @@
           '</ul></div>' +
         '</div>' +
         '<div class="container footer__bottom">' +
-          '<p>© 2026 花野 FLORA · 内蒙古师范大学《Web 前端技术开发》课程大作业 · 纯静态演示，不构成真实交易</p>' +
+          '<p>© 2026 花啦啦 HUALALA · 内蒙古师范大学《Web 前端技术开发》课程大作业 · 纯静态演示，不构成真实交易</p>' +
           '<div class="footer__pay"><span>微信支付</span><span>支付宝</span><span>货到付款</span></div>' +
         '</div>' +
       '</footer>';
@@ -252,6 +258,9 @@
   /* ---------------- 启动 ---------------- */
   function boot() {
     applyTheme(FY.store.theme.get(), true);
+    /* 允许通过 ?theme=dark / ?theme=light 直接指定，便于演示与截图 */
+    const themeParam = new URLSearchParams(location.search).get('theme');
+    if (themeParam === 'dark' || themeParam === 'light') applyTheme(themeParam, true);
     renderHeader();
     renderFooter();
     mountExtras();
